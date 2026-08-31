@@ -83,7 +83,9 @@
   }
 
   /* ---- Scroll reveal ---- */
-  var revealEls = document.querySelectorAll(".reveal, .reveal-scale");
+  var revealEls = document.querySelectorAll(
+    ".reveal, .reveal-scale, .reveal-left, .reveal-right"
+  );
   if ("IntersectionObserver" in window) {
     var revealObserver = new IntersectionObserver(
       function (entries, obs) {
