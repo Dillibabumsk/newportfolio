@@ -1,0 +1,20 @@
+{
+  "name": "newportfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of DILLIBABU K - Mechanical Engineering Student",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "lint": "echo 'No linter configured for static HTML'"
+  },
+  "keywords": [
+    "portfolio",
+    "mechanical-engineering"
+  ],
+  "author": "DILLIBABU K",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
