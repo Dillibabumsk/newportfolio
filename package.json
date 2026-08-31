@@ -1,0 +1,19 @@
+{
+  "name": "dillibabu-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of DILLIBABU K, a Mechanical Engineering student focused on mechanical design, manufacturing, automation, robotics, CAD, engineering analysis, and front-end development.",
+  "main": "index.html",
+  "scripts": {
+    "serve": "npx serve .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "portfolio",
+    "mechanical-engineering"
+  ],
+  "author": "DILLIBABU K",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
